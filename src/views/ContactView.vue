@@ -131,8 +131,8 @@ const dismissMessage = () => {
                 Email
               </h5>
 
-              <a href="mailto:martin@martinponce.com.ar" class="text-decoration-none">
-                martin@martinponce.com.ar
+              <a href="mailto:martinp88@gmail.com" class="text-decoration-none">
+                martinp88@gmail.com
               </a>
             </div>
 
